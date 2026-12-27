@@ -64,7 +64,7 @@ Replace `{{OLITHM_LINK}}` with the assigned project-specific link (required in t
 **[OlithmRouter]({{OLITHM_LINK}})** — a unified LLM API gateway operated by OLITHM, built to give developers a clear and hassle-free way to use leading models from one account. With one account, one API key, and one gateway, you can call models such as GPT, Claude, and Gemini without registering, topping up, and maintaining a separate integration for each provider. The same gateway supports OpenAI-compatible, Anthropic Messages, and Gemini protocols and works with AI coding tools such as Claude Code, Codex, Gemini CLI, and OpenCode, usually with nothing more than a Base URL change. A model can be connected to multiple upstreams, with automatic attempts to switch when an upstream disconnects, returns an error, or times out; API keys, private keys, email addresses, phone numbers, and other sensitive values are masked by default. Usage, cost, and latency can be checked request by request in the console, and keys, groups, quotas, and billing can be managed in one place for individual development, team collaboration, or enterprise production.
 ```
 
-> The fixed copy states only confirmed OlithmRouter capabilities (three protocols, multi-upstream failover, default masking of sensitive data, per-request usage and cost in the console). The qualifier "usually with nothing more than a Base URL change" must be kept and must not be turned into an absolute claim. Do not put credit amounts, model counts, or failover speed claims into the block.
+> The fixed copy states only confirmed OlithmRouter capabilities (three protocols, multi-upstream failover, default masking of sensitive data, per-request usage and cost in the console). The qualifier "usually with nothing more than a Base URL change" must be kept and must not be turned into absolute claims. Do not put credit amounts, model counts, or failover speed claims into the block.
 
 ## 4. Asset rules
 
@@ -195,7 +195,7 @@ Before committing, confirm every item:
 | --- | --- | --- |
 | Adding `<details>`, an inquiry line, `🎁 Exclusive offer`, or an other-sponsors table | The standard block is exactly three parts; extras make layouts inconsistent | Keep only the heading, banner, and description paragraph |
 | Writing slogans such as "30+ models", "millisecond failover", or "no degradation" | Not confirmed OlithmRouter claims | Keep the fixed copy and add nothing |
-| Turning "usually with nothing more than a Base URL change" into an absolute claim such as "only a Base URL change is needed" | Turns a conditional statement into an absolute promise | Keep qualifiers such as "usually" and the fixed copy as written |
+| Deleting qualifiers such as "usually with nothing more than a Base URL change" | Turns conditional statements into absolute promises | Keep the fixed copy as written |
 | The project has public repositories on both GitHub and Gitee, but only one shows the block | The other platform's README has no sponsor block | Show it on every platform that hosts the project; use the plain-Markdown Gitee version |
 | At the bottom of the README or in a separate `SPONSORS.md` | Not visible from the repository home page | Place it after the title/intro and before the first body section |
 | `raw.githubusercontent.com` images or HTML tags on Gitee | May fail to load or be restricted | Commit assets to the repository and use relative paths with plain Markdown |
