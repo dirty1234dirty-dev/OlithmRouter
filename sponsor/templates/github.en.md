@@ -12,7 +12,7 @@ Copy the whole block below into your README after the title, badges, and one-lin
 
 ## What you may change (keep the rest as is)
 
-- Both `{{OLITHM_LINK}}` occurrences: replace with the project-specific link, e.g. `https://olithm.com/?utm_source=github&utm_medium=sponsor&utm_campaign=creator-demo`. Before applying, use the lowercase project or repository name as `campaign`; if the approval notice confirms a different one, replace it accordingly.
+- Both `OLITHM_LINK` placeholders: replace with the project-specific link, e.g. `https://olithm.com/?utm_source=github&utm_medium=sponsor&utm_campaign=creator-demo`. Before applying, use the lowercase project or repository name as `campaign`; if the approval notice confirms a different one, replace it accordingly.
 - Banner link: may be replaced with your own invite link from https://olithm.com/invite; the name link always keeps the project-specific link.
 - End of the description paragraph (optional): append one sentence `邀请链接：[你的邀请链接](你的邀请链接)` or `Invite link: [your invite link](your invite link) · Invite code: YOUR-CODE`; not showing it does not affect review.
 

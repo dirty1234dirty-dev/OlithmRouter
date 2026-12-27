@@ -12,7 +12,7 @@
 
 ## 可改的地方（其余保持原样）
 
-- 两处 `{{OLITHM_LINK}}`：换成项目专属链接，如 `https://olithm.com/?utm_source=gitee&utm_medium=sponsor&utm_campaign=creator-demo`。申请前 `campaign` 先用项目名或仓库名的小写形式，审核通知确认后如有不同再替换。
+- 两处 `OLITHM_LINK` 占位符：换成项目专属链接，如 `https://olithm.com/?utm_source=gitee&utm_medium=sponsor&utm_campaign=creator-demo`。申请前 `campaign` 先用项目名或仓库名的小写形式，审核通知确认后如有不同再替换。
 - 横幅跳转链接：可换成你在 https://olithm.com/invite 获取的本人邀请链接；名称链接仍保留项目专属链接。
 - 介绍段末尾（非强制）：可加一句 `邀请链接：[你的邀请链接](你的邀请链接)` 或 `邀请码：你的邀请码`；不展示不影响审核。
 
