@@ -1,9 +1,8 @@
-# OlithmRouter Sponsor Block Standard (v2.0)
+# OlithmRouter Sponsor Block Standard (v2.1)
 
 > Applies to GitHub and Gitee repository READMEs participating in the [OlithmRouter Creator Sponsorship Program](CREATORS.en.md).
-> Layout reference: the `## ❤️ Sponsors` block in the [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) README — a heading, a clickable banner, and a sponsor description paragraph. Nothing else.
 
-This standard keeps OlithmRouter sponsor displays across creator repositories **consistent, readable, and verifiable**: one fixed H2 heading, one clickable official banner, and one fixed paragraph that opens with the brand name. Do not add a collapsible container, a sponsor inquiry line, an exclusive-offer paragraph, a divider, or a table of additional sponsors.
+This standard keeps OlithmRouter sponsor displays across creator repositories **consistent, readable, and verifiable**: one fixed H2 heading, one clickable official banner, and one fixed paragraph that opens with the brand name. Do not add a collapsible container, a sponsor inquiry line, an exclusive-offer paragraph, a divider, or a table of additional sponsors. Creators may also (optionally) add the invite link or invite code they obtained at [olithm.com/invite](https://olithm.com/invite) to the end of the description paragraph, and may make the banner open that invite link instead of the project-specific link.
 
 ## 1. What the standard block contains
 
@@ -12,8 +11,8 @@ The standard block has **exactly three parts**, in this order:
 | Order | Component | Notes |
 | --- | --- | --- |
 | 1 | Heading `## ❤️ 赞助商` / `## ❤️ Sponsors` | Use an H2 heading and keep the word "赞助商" or "Sponsors" |
-| 2 | Clickable banner image | Clicking the banner opens the project-specific link. GitHub uses `<picture>` to switch light/dark artwork; Gitee uses a plain-Markdown image link |
-| 3 | Sponsor description paragraph | The fixed paragraph that starts with `**[OlithmRouter](link)**`, see section 3 |
+| 2 | Clickable banner image | Clicking the banner opens the project-specific link or your site invite link (section 5). GitHub uses a centered HTML image link; Gitee uses a plain-Markdown image link |
+| 3 | Sponsor description paragraph | The fixed paragraph that starts with `**[OlithmRouter](link)**`, see section 3; an optional invite link or invite code sentence may be appended at the end (section 5.2) |
 
 Do **not** add `<details>`, `<summary>`, dividers, a "Want to appear here?" inquiry line, a `🎁 Exclusive offer` paragraph, a table of other sponsors, or any extra text. The whole block is shown directly.
 
@@ -40,18 +39,18 @@ Do not put it at the end of the README, only in `SPONSORS.md`, or under a vague 
 
 1. **Both platforms**: The same project must display the block on both GitHub and Gitee. One platform is not enough.
 2. **Matching language**: Use the Simplified Chinese version in Chinese READMEs and the English version in English READMEs. Bilingual repositories need both.
-3. **Exactly three parts**: Keep only the heading, the clickable banner, and the sponsor description paragraph, in that order. Do not add or remove parts.
+3. **Exactly three parts**: Keep only the heading, the clickable banner, and the sponsor description paragraph, in that order. Optional invite information may only be appended as one sentence at the end of the description paragraph.
 4. **Visible by default**: Both GitHub and Gitee show the block directly, without a collapsible container.
-5. **Fixed copy**: Use the fixed paragraph in section 3 and replace only `{{OLITHM_LINK}}`. Do not remove or alter factual statements, qualifiers, or link destinations, and do not add slogans, offer text, or credit promises inside the block.
-6. **One link**: The banner link and the name link must both point to the same project-specific link (section 5).
-7. **Local assets**: Commit the official banner PNG files to the creator repository under `assets/sponsors/olithmrouter/` and reference them with relative paths. Do not hotlink `raw.githubusercontent.com` or another image host.
+5. **Fixed copy**: Use the fixed paragraph in section 3. Do not remove or alter factual statements, qualifiers, or link destinations, and do not add slogans, offer text, or credit promises inside the block. An optional invite link or invite code may only be appended as described in section 5.2.
+6. **Link rules**: The name link always uses the project-specific link. The banner link uses the same project-specific link by default, or may be replaced with the site invite link you obtained at https://olithm.com/invite (section 5).
+7. **Local assets**: Commit the official banner `banner.png` to the creator repository under `assets/sponsors/olithmrouter/` and reference it with a relative path. Do not hotlink `raw.githubusercontent.com` or another image host.
 8. **Clear disclosure**: The heading and paragraph must make sponsorship obvious. Do not imply that OlithmRouter endorses the project through "officially recommended", "official partner", or "certified" claims.
 9. **Retention**: Keep the block for at least 30 days from credit issuance. Remove it within 7 days after expiry without renewal or after termination.
 10. **No fabrication**: Do not forge screenshots, repository status, star counts, or audience data, and do not add credit, discount, or earnings claims not confirmed by OlithmRouter. Do not use unconfirmed slogans such as "30+ models", "millisecond failover", or "no degradation".
 
 ## 3. Fixed copy
 
-Replace `{{OLITHM_LINK}}` with the assigned project-specific link (once in the banner link and once in the name link) and keep everything else, including punctuation and bold, exactly as written.
+Replace `{{OLITHM_LINK}}` with the assigned project-specific link (required in the name link; the banner link may use the same link or your site invite link) and keep everything else, including punctuation and bold, exactly as written.
 
 ### 3.1 Simplified Chinese
 
@@ -73,47 +72,77 @@ Copy the images from [sponsor/assets/](sponsor/assets/) into the **creator's own
 
 ```text
 assets/sponsors/olithmrouter/
-├── banner-light.png   # Light / default banner, 1600 × 340; used on GitHub and Gitee (required)
-├── banner-dark.png    # Dark banner, 1600 × 340; GitHub dark mode only (required for GitHub)
-└── logo.png           # Square mark, 128 × 128; optional, not used by the standard block
+├── banner.png   # Official banner, 2172 × 724; used on GitHub and Gitee (required)
+└── logo.png     # Square mark, 128 × 128; optional, not used by the standard block
 ```
 
 | Asset | Spec | Use |
 | --- | --- | --- |
-| `banner-light.png` | 1600 × 340 PNG | Default GitHub banner; the only banner on Gitee |
-| `banner-dark.png` | 1600 × 340 PNG | Dark-mode banner in GitHub `<picture>` |
+| `banner.png` | 2172 × 724 PNG | The only official banner for GitHub and Gitee |
 | `logo.png` | 128 × 128 PNG | Optional; not used in the standard block, only for other pages that need a square mark |
 
-- Commit at least `banner-light.png`; the GitHub version also needs `banner-dark.png`. `logo.png` is optional.
-- Copy assets only from [sponsor/assets/](sponsor/assets/) in this repository. Do not screenshot, redraw, recolor, crop text, or add your own watermark.
-- Always use the relative path `assets/sponsors/olithmrouter/...` so both GitHub and Gitee can load the assets.
+- Commit `banner.png`; `logo.png` is optional.
+- Use only the official artwork copied from [sponsor/assets/banner.png](sponsor/assets/banner.png). Do not screenshot, redraw, recolor, crop text, or add your own watermark.
+- Always use the relative path `assets/sponsors/olithmrouter/banner.png` so both GitHub and Gitee can load the asset.
 - Use `OlithmRouter` as the GitHub banner `alt` text; on Gitee use `OlithmRouter — 统一 LLM API 中转网关` (or `OlithmRouter — unified LLM API gateway` in the English version).
 
-## 5. Link and UTM rules
+## 5. Link, invite, and UTM rules
 
-On approval, OlithmRouter assigns each project a campaign ID and provides the project-specific link for each platform:
+### 5.1 Project-specific link
+
+The program works display-first: before you apply, use the lowercase project or repository name as the `campaign`. OlithmRouter confirms or assigns each project's final campaign ID in the approval notice and provides the project-specific link for each platform:
 
 | Platform | Standard link |
 | --- | --- |
 | GitHub | `https://olithm.com/?utm_source=github&utm_medium=sponsor&utm_campaign={{CAMPAIGN}}` |
 | Gitee | `https://olithm.com/?utm_source=gitee&utm_medium=sponsor&utm_campaign={{CAMPAIGN}}` |
 
-- `{{CAMPAIGN}}` is assigned by OlithmRouter. A lowercase project or repository name (for example `creator-demo`) with only lowercase letters, digits, and hyphens is preferred.
+- `{{CAMPAIGN}}`: before applying, use the lowercase project or repository name (for example `creator-demo`, with only lowercase letters, digits, and hyphens); the approval notice confirms or assigns the final campaign, and you update the links if it differs.
 - If the approval notice provides a dedicated short link or registration link, use that link as provided and do not append UTM parameters yourself.
-- In the same README on one platform, the banner link and the name link must match exactly.
-- Do not replace the link with the bare `https://olithm.com/` URL or a personal referral link; doing so makes the project impossible to verify.
-- Do not hide the destination behind a URL shortener and do not add other referral parameters.
+- The **name link** (the `**[OlithmRouter](link)**` that opens the description) always uses the project-specific link, which is how the project is verified.
+- The **banner link** defaults to the same project-specific link, or may be replaced with the site invite link you obtained at [https://olithm.com/invite](https://olithm.com/invite) (section 5.2).
+- When both use the project-specific link, they must match exactly.
+- Do not replace the link with the bare `https://olithm.com/` URL or someone else's invite link. Do not hide the destination behind a URL shortener and do not add other referral parameters.
+
+### 5.2 Site invite link or invite code (optional)
+
+- Sign in to the OlithmRouter website and get your own invite link or invite code at [https://olithm.com/invite](https://olithm.com/invite).
+- Showing invite information is entirely up to you: **not showing it does not affect review, verification, or credit issuance**.
+- If you want to show it, append one sentence at the end of the description paragraph (it stays part of the same paragraph; no new heading or separate block). Use either or both:
+
+```markdown
+邀请链接：[你的邀请链接](你的邀请链接)
+```
+
+```markdown
+邀请码：你的邀请码
+```
+
+```markdown
+邀请链接：[你的邀请链接](你的邀请链接) · 邀请码：你的邀请码
+```
+
+English wording:
+
+```markdown
+Invite link: [your invite link](your invite link) · Invite code: YOUR-CODE
+```
+
+- The invite link must come unchanged from the https://olithm.com/invite page, and the invite code must be the one actually generated for your account. Do not invent one and do not point to other sites or third-party referral links.
+- When the banner opens your invite link, the name link still keeps the project-specific link. The invite link is only for the banner or the invite sentence, never a replacement for the name link.
+- Invite information may only state the invitation itself. Do not promise cashback rates, earnings, or "guaranteed credit on signup"; referral and promotion rules follow the live website.
+- With the optional invite sentence, the block is still three parts: heading, banner, description paragraph.
 
 ## 6. GitHub vs. Gitee
 
 ### 6.1 GitHub version
 
-Center the banner with `<p align="center">` and use `<picture>` to switch between `banner-dark.png` and `banner-light.png` with GitHub's light/dark theme:
+Center the banner with `<p align="center">` and link the image to the project-specific link or your site invite link:
 
 ```markdown
 ## ❤️ Sponsors
 
-<p align="center"><a href="{{OLITHM_LINK}}"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sponsors/olithmrouter/banner-dark.png"><img src="assets/sponsors/olithmrouter/banner-light.png" alt="OlithmRouter" width="100%"></picture></a></p>
+<p align="center"><a href="{{OLITHM_LINK}}"><img src="assets/sponsors/olithmrouter/banner.png" alt="OlithmRouter" width="100%"></a></p>
 
 **[OlithmRouter]({{OLITHM_LINK}})** — a unified LLM API gateway operated by OLITHM……
 ```
@@ -125,7 +154,7 @@ Gitee uses plain Markdown only and does not rely on `<details>`, `<picture>`, HT
 ```markdown
 ## ❤️ Sponsors
 
-[![OlithmRouter — unified LLM API gateway](assets/sponsors/olithmrouter/banner-light.png)]({{OLITHM_LINK}})
+[![OlithmRouter — unified LLM API gateway](assets/sponsors/olithmrouter/banner.png)]({{OLITHM_LINK}})
 
 **[OlithmRouter]({{OLITHM_LINK}})** — a unified LLM API gateway operated by OLITHM……
 ```
@@ -136,10 +165,10 @@ Gitee uses plain Markdown only and does not rely on `<details>`, `<picture>`, HT
 | --- | --- | --- |
 | Template | [templates/github.zh-CN.md](sponsor/templates/github.zh-CN.md) / [github.en.md](sponsor/templates/github.en.md) | [templates/gitee.zh-CN.md](sponsor/templates/gitee.zh-CN.md) / [gitee.en.md](sponsor/templates/gitee.en.md) |
 | Heading | `## ❤️ 赞助商` / `## ❤️ Sponsors` | Same |
-| Banner markup | `<p align="center">` + `<picture>` light/dark switch | `[![...](banner-light.png)](project-specific link)` |
-| Assets needed | `banner-light.png`, `banner-dark.png` | `banner-light.png` |
-| Image path | `assets/sponsors/olithmrouter/...` | `assets/sponsors/olithmrouter/...` |
-| External images | No third-party image hosts | No `raw.githubusercontent.com` or third-party image hosts |
+| Banner markup | Centered `<p align="center">` + `<img>` image link | `[![...](banner.png)](link)` |
+| Assets needed | `banner.png` | `banner.png` |
+| Image path | `assets/sponsors/olithmrouter/banner.png` | `assets/sponsors/olithmrouter/banner.png` |
+| External images | No third-party image hosts | No `raw.githubusercontent.com`, HTML tags, or third-party image hosts |
 
 > Gitee uses a conservative, plain-Markdown version that does not depend on whether `<details>`, `<picture>`, or complex HTML is supported. Even if Gitee adds support later, keep this compatible version.
 
@@ -152,9 +181,10 @@ Before committing, confirm every item:
 - [ ] Heading is `## ❤️ 赞助商` or `## ❤️ Sponsors`
 - [ ] The block has exactly three parts — heading, clickable banner, description paragraph — with no `<details>`, `<summary>`, inquiry line, `🎁 Exclusive offer`, other-sponsors table, or divider
 - [ ] All `{{...}}` placeholders are replaced; searching the file for `{{` returns nothing
-- [ ] GitHub uses `<picture>` for light/dark banners; Gitee uses a plain-Markdown image link with no `<details>`, `<picture>`, or `raw.githubusercontent.com`
-- [ ] The banner is committed under `assets/sponsors/olithmrouter/` and loads on both the GitHub and Gitee repository pages
-- [ ] Banner and name links match exactly; `utm_source` matches the platform (`github` / `gitee`)
+- [ ] GitHub uses a centered `<p align="center">` + `<img>`; Gitee uses a plain-Markdown image link with no `<details>`, `<picture>`, or `raw.githubusercontent.com`
+- [ ] The official banner is committed at `assets/sponsors/olithmrouter/banner.png` and loads on both the GitHub and Gitee repository pages
+- [ ] The name link is the project-specific link; the banner link is the same project-specific link or your site invite link; when both use the project-specific link they match exactly, and `utm_source` matches the platform (`github` / `gitee`)
+- [ ] If invite information is shown: it comes from https://olithm.com/invite, is real, and makes no earnings promises; not showing it is also compliant
 - [ ] The fixed paragraph is complete and not rewritten, shortened, or exaggerated
 - [ ] The heading makes sponsorship obvious; there are no misleading "officially recommended" or "certified" claims
 - [ ] The retention period (at least 30 days) and expiry date are recorded
@@ -169,11 +199,11 @@ Before committing, confirm every item:
 | GitHub only, no Gitee | Fails the two-platform requirement | Add the block to both; use the plain-Markdown Gitee version |
 | At the bottom of the README or in a separate `SPONSORS.md` | Not visible from the repository home page | Place it after the title/intro and before the first body section |
 | `raw.githubusercontent.com` images or HTML tags on Gitee | May fail to load or be restricted | Commit assets to the repository and use relative paths with plain Markdown |
-| Missing `banner-dark.png` on GitHub | The banner may break in dark mode | Commit both banners under `assets/sponsors/olithmrouter/` |
-| Replacing the project-specific link with `https://olithm.com/` | The project cannot be verified | Use the link assigned in the approval notice |
-| Banner and name links differ, or `utm_source` names the wrong platform | Click sources cannot be verified | Make both identical; use `github` on GitHub and `gitee` on Gitee |
+| Not committing `banner.png`, or referencing old banner files | Broken banner or artwork that is no longer official | Commit the official `banner.png` under `assets/sponsors/olithmrouter/` |
+| Replacing the name link with the invite link or `https://olithm.com/` | The project cannot be verified | Keep the project-specific link on the name; use the invite link only for the banner or the invite sentence |
+| Pointing the banner at someone else's invite link or a third-party short link | Not your site invite link; cannot be verified | Use only the project-specific link or your own invite link from https://olithm.com/invite |
+| Inventing an invite code or writing "guaranteed on signup" / "XX% cashback" | Conflicts with live official rules; unconfirmed promise | Use your real invite code; referral rules follow the website and amounts are not hard-coded |
 | Renaming the heading to "Partners" or "Friends" | Hides sponsorship and breaks disclosure | Keep "赞助商" / "Sponsors" in the heading |
-| Adding text without committing the banner image | Images break and the layout is incomplete | Commit the banner PNG files under `assets/sponsors/olithmrouter/` |
 
 ## 9. Files
 

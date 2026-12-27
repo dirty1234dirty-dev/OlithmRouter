@@ -124,15 +124,15 @@ Some image and video models are billed per request. Account balance, key quotas,
 
 ## 🤝 Creator Sponsorship Program
 
-OlithmRouter offers free model credit to creators of public projects. Apply by displaying the OlithmRouter sponsor block in your project's README on both **GitHub and Gitee**, following one standard format. The block matches the sponsor section in the [sub2api](https://github.com/Wei-Shaw/sub2api) README and has only three parts: a `## ❤️ Sponsors` heading, a clickable banner image, and a sponsor description that opens with the brand name. GitHub uses `<picture>` to switch between light and dark banners; Gitee uses a plain-Markdown image link.
+OlithmRouter offers free model credit to creators of public projects. **The single project needs at least 100 stars on its GitHub repository.** Apply by displaying the OlithmRouter sponsor block in your project's README on both **GitHub and Gitee**, following one standard format. The block has only three parts: a `## ❤️ 赞助商` / `## ❤️ Sponsors` heading, a clickable banner image, and a sponsor description that opens with the brand name. GitHub uses a centered HTML image link; Gitee uses a plain-Markdown image link. You may also (optionally) append the invite link or invite code you obtained at [olithm.com/invite](https://olithm.com/invite) to the end of the description, and the banner may open that invite link instead.
 
-- **What creators receive**: free model credit after approval and display verification. The eligible models, amount, and validity period are stated in the approval notice.
-- **What you need to do**: show OlithmRouter under a Sponsors heading (heading + clickable banner + fixed description paragraph) in the README of the same project on both GitHub and Gitee, and use the project-specific link throughout.
-- **How to apply**: contact us through [Support](https://www.olithm.com/support) or [Telegram](https://t.me/OLITHM) with your project and both repository URLs.
+- **What creators receive**: free model credit after the display passes verification. The eligible models, amount, and validity period are stated in the approval notice.
+- **What you need to do**: first show OlithmRouter under a Sponsors heading (heading + clickable banner + fixed description paragraph) in the README of the same project on both GitHub and Gitee, then submit your application.
+- **How to apply**: once both platforms are live, submit your project and both README links through [Support](https://www.olithm.com/support).
 
 | Document | What it covers |
 | --- | --- |
-| [Creator Sponsorship Program](CREATORS.en.md) | Eligibility, credit terms, two-platform display requirements, review, and termination |
+| [Creator Sponsorship Program](CREATORS.en.md) | Eligibility (including the 100-star requirement), credit terms, two-platform display requirements, review, and termination |
 | [Sponsor Block Standard](SPONSOR-STANDARD.en.md) | Layout, fixed copy, assets, link rules, and common mistakes |
 | [Creator Kit](sponsor/README.md) | Copy-paste templates for GitHub and Gitee, full examples, and a self-check list |
 
