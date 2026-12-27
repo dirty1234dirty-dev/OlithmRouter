@@ -124,15 +124,15 @@ OlithmRouter 主要按实际用量计费：
 
 ## 🤝 创作者赞助计划
 
-OlithmRouter 为公开项目的创作者提供免费模型额度，**单个项目需在 GitHub 仓库获得 100 Star 以上**。只要在自己项目的 **GitHub 与 Gitee 仓库 README** 中，按统一格式展示 OlithmRouter 赞助商区块，即可申请。区块只有三部分：`## ❤️ 赞助商` 标题、可点击的横幅图，以及以品牌名开头的赞助商介绍段。GitHub 使用居中的 HTML 图片链接，Gitee 使用纯 Markdown 图片链接。介绍段末尾还可以（非强制）附上你在[站内邀请页](https://olithm.com/invite)获取的邀请链接或邀请码，横幅的跳转链接也可以用该邀请链接代替。
+OlithmRouter 为公开项目的创作者提供免费模型额度，**单个项目需在所在平台（GitHub 或 Gitee）获得 100 Star 以上**。在自己项目的 **GitHub 或 Gitee 仓库 README** 中，按统一格式展示 OlithmRouter 赞助商区块，即可申请——任一平台都可以，不要求两个平台都有；两个平台都有公开仓库的，两边都展示。区块只有三部分：`## ❤️ 赞助商` 标题、可点击的横幅图，以及以品牌名开头的赞助商介绍段。GitHub 使用居中的 HTML 图片链接，Gitee 使用纯 Markdown 图片链接。介绍段末尾还可以（非强制）附上你在[站内邀请页](https://olithm.com/invite)获取的邀请链接或邀请码，横幅的跳转链接也可以用该邀请链接代替。
 
 - **创作者获得**：完成展示并通过核验后，发放免费模型额度；模型范围、额度、有效期以审核通知为准。
-- **需要做什么**：先在 GitHub 与 Gitee 的同一项目 README 中，以「赞助商」区块展示 OlithmRouter（标题 + 可点击横幅 + 固定介绍段），再提交申请。
-- **申请方式**：完成双平台展示后，通过[站内客服](https://www.olithm.com/support)提交项目与两个仓库的 README 链接。
+- **需要做什么**：先在项目所在平台（GitHub 或 Gitee）的 README 中，以「赞助商」区块展示 OlithmRouter（标题 + 可点击横幅 + 固定介绍段），再提交申请。
+- **申请方式**：完成展示后，通过[站内客服](https://www.olithm.com/support)提交项目与已展示平台的 README 链接。
 
 | 文档 | 内容 |
 | --- | --- |
-| [创作者赞助计划](CREATORS.md) | 申请条件（含 100 Star 要求）、赞助内容、双平台展示要求、审核与终止规则 |
+| [创作者赞助计划](CREATORS.md) | 申请条件（含 100 Star 要求）、赞助内容、展示要求、审核与终止规则 |
 | [赞助商区块标准](SPONSOR-STANDARD.md) | 版式、固定文案、素材、链接规范与常见错误 |
 | [Creator Kit](sponsor/README.md) | 可复制的 GitHub / Gitee 模板、完整示例与自检清单 |
 

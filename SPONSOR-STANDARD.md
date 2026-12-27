@@ -1,6 +1,6 @@
 # OlithmRouter 赞助商区块标准（v2.1）
 
-> 适用对象：参与 [OlithmRouter 创作者赞助计划](CREATORS.md) 的 GitHub 与 Gitee 仓库 README。
+> 适用对象：参与 [OlithmRouter 创作者赞助计划](CREATORS.md) 的 GitHub 或 Gitee 仓库 README（任一平台均可申请，不要求两个平台都有）。
 
 本标准让每个创作者仓库中的 OlithmRouter 赞助展示**看起来一致、读得懂、可核验**：固定一个二级标题、一张可点击的官方横幅、一段以品牌名开头的固定介绍。区块内不再放折叠容器、赞助咨询行、专属福利段、分隔线或其他赞助商表格。创作者还可以（非强制）在介绍段末尾展示自己在 [olithm.com/invite](https://olithm.com/invite) 获取的站内邀请链接或邀请码，横幅的跳转链接也可以用该邀请链接代替。
 
@@ -37,10 +37,10 @@
 
 ## 2. 必须遵守的规则
 
-1. **双平台一致**：GitHub 与 Gitee 的同一项目仓库都要按本标准展示，不能只放一个平台。
+1. **平台一致**：在项目拥有公开仓库的每个平台都按本标准展示——GitHub 或 Gitee 任一平台即可申请；两个平台都有公开仓库的，两边都要展示。
 2. **语言匹配**：中文 README 用简体中文版，英文 README 用英文版；双语仓库两边都要放。
 3. **三部分固定**：只保留标题、可点击横幅、赞助商介绍段，顺序不变，不多不少；可选邀请信息只能作为介绍段末尾的一句附加内容。
-4. **默认可见**：GitHub 与 Gitee 都直接显示区块，不使用折叠容器。
+4. **默认可见**：直接显示区块，不使用折叠容器。
 5. **固定文案不改写**：介绍段使用第 3 节的固定文案；不得删改其中的事实、限定说明或链接指向，也不要在区块内另加宣传语、福利说明或额度承诺。可选的邀请链接或邀请码只能按第 5.2 节附在段末。
 6. **链接合规**：名称链接始终使用项目专属链接；横幅链接默认使用同一个项目专属链接，也可以换成你在 https://olithm.com/invite 获取的站内邀请链接（见第 5 节）。
 7. **素材本地化**：把官方横幅 `banner.png` 提交到创作者仓库的 `assets/sponsors/olithmrouter/`，使用相对路径引用。不要热链 `raw.githubusercontent.com`，不要外链其他图床。
@@ -176,13 +176,13 @@ Gitee 只使用纯 Markdown，不依赖 `<details>`、`<picture>`、HTML 表格�
 
 复制标准区块后，在提交前逐项确认：
 
-- [ ] GitHub 与 Gitee 两个平台的对应仓库 README 都已加入，且都在标题/简介之后、正文第一节之前
+- [ ] 项目所在平台（GitHub、Gitee 或两者）的 README 都已加入，且都在标题/简介之后、正文第一节之前
 - [ ] 中文 README 使用简体中文版，英文 README 使用英文版；双语仓库两边齐全
 - [ ] 标题是 `## ❤️ 赞助商` 或 `## ❤️ Sponsors`
 - [ ] 区块只有三部分：标题、可点击横幅、介绍段；没有 `<details>`、`<summary>`、咨询行、`🎁 专属福利`、其他赞助商表格或分隔线
 - [ ] 所有 `{{...}}` 占位符都已替换，全文搜索不到 `{{`
-- [ ] GitHub 版用居中 `<p align="center">` + `<img>`；Gitee 版是纯 Markdown 图片链接，没有 `<details>`、`<picture>`、`raw.githubusercontent.com`
-- [ ] 官方横幅已提交到 `assets/sponsors/olithmrouter/banner.png`，在 GitHub 与 Gitee 的仓库页面都能正常显示
+- [ ] 用 GitHub 时是居中 `<p align="center">` + `<img>`；用 Gitee 时是纯 Markdown 图片链接，没有 `<details>`、`<picture>`、`raw.githubusercontent.com`
+- [ ] 官方横幅已提交到 `assets/sponsors/olithmrouter/banner.png`，在对应平台的仓库页面能正常显示
 - [ ] 名称链接是项目专属链接；横幅链接是同一个项目专属链接或你的站内邀请链接；两处都用项目专属链接时完全一致，`utm_source` 与平台一致（`github` / `gitee`）
 - [ ] 如展示邀请链接或邀请码：来自 https://olithm.com/invite、真实有效，没有收益承诺；未展示也符合标准
 - [ ] 固定文案完整保留，没有被改写、删减或夸大
@@ -196,7 +196,7 @@ Gitee 只使用纯 Markdown，不依赖 `<details>`、`<picture>`、HTML 表格�
 | 在区块里加 `<details>`、咨询行、`🎁 专属福利` 或其他赞助商表格 | 标准区块固定为三部分，额外内容会造成版式不一致 | 只保留标题、横幅、介绍段 |
 | 写「30+ 模型」「毫秒级切换」「不降智」等宣传语 | 不是 OlithmRouter 已确认的说法 | 保留固定文案，不自行添加 |
 | 删掉「福利或明确标注记录数据的分组除外」等限定语 | 把有条件的说明改成了绝对化承诺 | 固定文案按原样保留 |
-| 只放 GitHub，不放 Gitee | 未满足双平台要求 | 两个平台都放；Gitee 用纯 Markdown 兼容版 |
+| 项目在 GitHub 与 Gitee 都有公开仓库，却只在其中一个平台展示 | 另一个平台的 README 没有赞助商区块 | 有公开仓库的平台都放；Gitee 用纯 Markdown 兼容版 |
 | 放在 README 最底部或单独的 `SPONSORS.md` | 首页不可见，不符合位置要求 | 放在标题/简介之后、正文第一节之前 |
 | Gitee 使用 `raw.githubusercontent.com` 图片或 HTML 标签 | 可能加载失败或被限制 | 素材提交到仓库，用相对路径 + 纯 Markdown |
 | 没提交 `banner.png` 或引用了旧版素材 | 横幅裂图或与官方素材不一致 | 提交官方 `banner.png` 到 `assets/sponsors/olithmrouter/` |

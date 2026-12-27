@@ -9,12 +9,12 @@ This document defines the program rules. For layout and copy standards, see [SPO
 | Item | Rule |
 | --- | --- |
 | Sponsor | OlithmRouter, operated by OLITHM |
-| Who can apply | Creators and open-source maintainers with public projects on both GitHub and Gitee, where the single project has at least 100 GitHub stars |
+| Who can apply | Creators and open-source maintainers with public projects on GitHub or Gitee, where the single project has at least 100 stars |
 | What you receive | Free model credit. Model scope, amount, and validity period are stated in the approval notice |
-| Placement | Default-branch README on both GitHub and Gitee, after the title, badges, and one-line intro, and before the first body section |
+| Placement | Default-branch README on the platform(s) hosting the project (GitHub, Gitee, or both), after the title, badges, and one-line intro, and before the first body section |
 | Format | A `## ❤️ Sponsors` heading, a clickable official OlithmRouter banner, and the fixed sponsor description paragraph — these three parts only; an optional site invite link or invite code may be appended at the end of the description |
 | Minimum display period | At least 30 days from credit issuance; renewal can be requested before expiry |
-| How to apply | Finish the GitHub and Gitee display first, then submit through [Support](https://www.olithm.com/support) |
+| How to apply | Finish the display on the platform(s) hosting the project first, then submit through [Support](https://www.olithm.com/support) |
 
 ## What the sponsorship covers
 
@@ -26,10 +26,10 @@ This document defines the program rules. For layout and copy standards, see [SPO
 ## Eligibility
 
 1. You own the repository or are a maintainer authorized by the owner to edit its README.
-2. The same project has public repositories on both GitHub and Gitee. If it exists on only one platform, create the counterpart first.
-3. Both repositories are public, not forks, and not archived, and their default-branch README files are accessible.
+2. The same project has a public repository on GitHub or Gitee — **either platform is enough; both are not required**. If the project has public repositories on both platforms, show the block on both.
+3. The repository or repositories (on one or both platforms) are public, not forks, and not archived, and the default-branch README is accessible.
 4. The repositories contain a real project with ongoing maintenance. Empty repositories, pure directory or scraper pages, and repositories created only to display a sponsorship are not eligible.
-5. **The single project has at least 100 stars on its GitHub repository** (as of the time of application). When one account applies for several projects, each project is counted separately.
+5. **The single project has at least 100 stars on its hosting platform (GitHub or Gitee)** (as of the time of application). When one account applies for several projects, each project is counted separately.
 6. You accept these rules, the [Sponsor Block Standard](SPONSOR-STANDARD.en.md), and the [OlithmRouter Terms of Service](https://olithm.com/terms).
 7. One account may apply for several eligible main repositories. Each repository is verified separately; whether credit offers stack is stated in the approval notice.
 
@@ -37,11 +37,11 @@ This document defines the program rules. For layout and copy standards, see [SPO
 
 If any item is missing, we will ask you to fix it within a deadline. If it is still missing after the deadline, the display is treated as incomplete.
 
-1. **Both platforms**: The corresponding repositories on GitHub and Gitee must both display the block. One platform alone does not count.
+1. **Platforms**: Display the block on every platform where the project has a public repository — GitHub or Gitee alone is fine; if the project has public repositories on both, show it on both.
 2. **Placement**: Put the sponsor block after the README title, badges, and one-line intro, and before the first body section. A reader should see it on the repository home page without scrolling to the bottom. Do not place it only in a separate `SPONSORS.md` or at the end of the README.
 3. **Language versions**: Use the Simplified Chinese version in Chinese README files and the English version in English README files. If the project has both Chinese and English READMEs, both must include the matching version.
 4. **Three-part structure**: The block is exactly three parts — the heading `## ❤️ 赞助商` / `## ❤️ Sponsors`, a clickable official OlithmRouter banner, and the fixed description paragraph that opens with the brand name. Do not add `<details>` folding, a sponsor inquiry line, a "🎁 Exclusive offer" paragraph, a divider, an other-sponsors table, or any extra text. An optional site invite link or invite code may only be appended as one sentence at the end of the description paragraph.
-5. **Shown by default**: Both GitHub and Gitee display the block directly, without a collapsible container.
+5. **Shown by default**: The block is displayed directly, without a collapsible container.
 6. **Fixed copy**: Do not change factual statements in the fixed copy, its qualifiers (such as "except in welfare groups or groups explicitly marked as recording data" and "usually with nothing more than a Base URL change"), the official banner, or the block structure. Replace only links. Do not add slogans, credit amounts, or offer promises inside the block; an optional invite link or invite code may only be appended at the end of the description as described under "Project-specific link and invite rules".
 7. **Links**: The name link must use the project-specific link assigned by OlithmRouter. The banner link uses the same project-specific link by default, or may be replaced with the site invite link you obtained at [https://olithm.com/invite](https://olithm.com/invite). Do not replace it with a personal link, another person's referral link, or an unrelated short link.
 8. **Retention**: Keep the block for at least 30 days from credit issuance and while the credit is valid or the program continues. Renewal can be requested before expiry.
@@ -70,10 +70,10 @@ Gitee:  https://olithm.com/?utm_source=gitee&utm_medium=sponsor&utm_campaign=<ca
 
 ## Application and fulfillment
 
-1. **Display first**: Add the standard sponsor block (heading, clickable banner, fixed description paragraph) to the same project's README on both GitHub and Gitee, and confirm the banner loads and the links are correct.
-2. **Submit the application**: Once the display is live, submit through [Support](https://www.olithm.com/support) using the application template below and include both README links. Never send passwords, API keys, or verification codes.
-3. **Eligibility review**: We check the repository status (including the GitHub star count), README structure, and project content.
-4. **Display verification**: We verify the sponsor block on both GitHub and Gitee against the standard.
+1. **Display first**: Add the standard sponsor block (heading, clickable banner, fixed description paragraph) to the project's README on the platform(s) hosting it (GitHub, Gitee, or both), and confirm the banner loads and the links are correct.
+2. **Submit the application**: Once the display is live, submit through [Support](https://www.olithm.com/support) using the application template below and include the README link(s) for the platform(s) you submitted. Never send passwords, API keys, or verification codes.
+3. **Eligibility review**: We check the repository status (including the star count), README structure, and project content.
+4. **Display verification**: We verify the sponsor block on the submitted platform(s) against the standard.
 5. **Approval notice and credit**: After verification passes, we send the approval notice through Support with the free-credit scope, amount, validity period, minimum display period, and final project-specific link, and grant the free credit to the applicant's account.
 6. **Spot checks and renewal**: We may spot-check during the display period. Renewal can be requested before expiry and requires continued compliance and verification.
 
@@ -84,7 +84,7 @@ Gitee:  https://olithm.com/?utm_source=gitee&utm_medium=sponsor&utm_campaign=<ca
 - **Voluntary exit**: Creators may ask to end the sponsorship early. How unused credit is handled is stated in the approval notice.
 - **Removal**: If the sponsorship expires without renewal, is terminated, or ends voluntarily, remove the OlithmRouter sponsor block and related assets from the README within 7 days.
 - **Violations**: We will first ask you to fix the issue within a deadline. If it is not fixed or the violation is serious, we may pause or terminate the program, revoke unused credit, and disqualify you from future applications:
-  - displaying the block on only one platform, removing it early, or hiding it;
+  - displaying the block on only some of the platforms where the project has public repositories, removing it early, or hiding it;
   - changing the block structure, key facts in the fixed copy, official assets, or the project-specific link, replacing the name link with an invite link or someone else's link, or adding folding, an inquiry line, an exclusive offer, an other-sponsors table, or other extras to the block;
   - forging display screenshots or repository status, or submitting false information;
   - making a repository private, archiving or deleting it, or turning it into an empty shell;
@@ -101,29 +101,30 @@ Gitee:  https://olithm.com/?utm_source=gitee&utm_medium=sponsor&utm_campaign=<ca
 ## Application template
 
 ```text
-OlithmRouter Creator Sponsorship Program — Application (GitHub and Gitee display already live)
+OlithmRouter Creator Sponsorship Program — Application (display already live)
 
 - Project name:
-- GitHub repository:
-- Gitee repository:
-- GitHub stars:
+- Applying on (GitHub / Gitee / both):
+- GitHub repository (leave blank if none):
+- Gitee repository (leave blank if none):
+- Stars on the hosting platform:
 - One-line project description:
 - README languages (Chinese / English / bilingual):
 - Audience or community details (optional):
 - OlithmRouter account email or user ID:
-- GitHub README link:
-- Gitee README link:
+- GitHub README link (if any):
+- Gitee README link (if any):
 ```
 
 ## Review checklist (for operators and creators)
 
-- [ ] GitHub and Gitee repositories are public, not forks, not archived, and READMEs are accessible
-- [ ] The single project has at least 100 stars on GitHub (as of application)
-- [ ] Both platforms show the block after the title/intro and before the first body section
+- [ ] Repositories on the submitted platform(s) are public, not forks, not archived, and READMEs are accessible
+- [ ] The single project has at least 100 stars on its hosting platform (as of application)
+- [ ] Every platform hosting the project (GitHub, Gitee, or both) shows the block after the title/intro and before the first body section
 - [ ] Chinese README uses the Simplified Chinese version; English README uses the English version; bilingual repositories have both
 - [ ] Heading is `## ❤️ 赞助商` or `## ❤️ Sponsors`
 - [ ] The block is exactly three parts — heading, clickable banner, fixed description paragraph — with no `<details>`, inquiry line, `🎁 Exclusive offer`, other-sponsors table, or divider
-- [ ] GitHub uses a centered HTML image link; Gitee uses a plain-Markdown image link
+- [ ] GitHub submissions use a centered HTML image link; Gitee submissions use a plain-Markdown image link
 - [ ] The name link is the project-specific link; the banner link is the same project-specific link (identical, matching UTM) or the creator's own invite link from https://olithm.com/invite
 - [ ] The official banner `banner.png` is committed under `assets/sponsors/olithmrouter/` and loads correctly
 - [ ] If invite information is shown: it is real, comes from olithm.com/invite, and makes no earnings promises; not showing it is also compliant
@@ -132,5 +133,5 @@ OlithmRouter Creator Sponsorship Program — Application (GitHub and Gitee displ
 ## Related files
 
 - [Sponsor Block Standard](SPONSOR-STANDARD.en.md) — layout, fixed copy, assets, and link rules
-- [Creator kit](sponsor/README.md) — files, four-step setup, and self-check
+- [Creator kit](sponsor/README.md) — files, setup steps, and self-check
 - [简体中文](CREATORS.md)
