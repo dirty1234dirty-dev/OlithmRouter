@@ -55,16 +55,16 @@
 ### 3.1 简体中文
 
 ```markdown
-**[OlithmRouter]({{OLITHM_LINK}})** —— 由 OLITHM 运营的统一 LLM API 中转网关，致力于为开发者提供统一、透明、省心的多模型接入体验。一个账号、一把 API Key、一个入口，即可调用 GPT、Claude、Gemini 等主流模型，无需为每个模型分别注册、充值或维护不同的接入方式；同一个网关支持 OpenAI 兼容、Anthropic Messages 与 Gemini 三种协议，适配 Claude Code、Codex、Gemini CLI、OpenCode 等 AI 编程工具，通常只需修改 Base URL 即可接入。同一模型可连接多个上游，在上游断线、报错或超时时自动尝试切换；请求默认对 API Key、私钥、邮箱、手机号等敏感信息脱敏（福利或明确标注记录数据的分组除外），调用用量、费用与耗时可在控制台逐条核对。无论是日常开发、团队协作还是企业生产环境，都能在一个控制台里管理 Key、分组、额度与账单。
+**[OlithmRouter]({{OLITHM_LINK}})** —— 由 OLITHM 运营的统一 LLM API 中转网关，致力于为开发者提供统一、透明、省心的多模型接入体验。一个账号、一把 API Key、一个入口，即可调用 GPT、Claude、Gemini 等主流模型，无需为每个模型分别注册、充值或维护不同的接入方式；同一个网关支持 OpenAI 兼容、Anthropic Messages 与 Gemini 三种协议，适配 Claude Code、Codex、Gemini CLI、OpenCode 等 AI 编程工具，通常只需修改 Base URL 即可接入。同一模型可连接多个上游，在上游断线、报错或超时时自动尝试切换；请求默认对 API Key、私钥、邮箱、手机号等敏感信息脱敏，调用用量、费用与耗时可在控制台逐条核对。无论是日常开发、团队协作还是企业生产环境，都能在一个控制台里管理 Key、分组、额度与账单。
 ```
 
 ### 3.2 English
 
 ```markdown
-**[OlithmRouter]({{OLITHM_LINK}})** — a unified LLM API gateway operated by OLITHM, built to give developers a clear and hassle-free way to use leading models from one account. With one account, one API key, and one gateway, you can call models such as GPT, Claude, and Gemini without registering, topping up, and maintaining a separate integration for each provider. The same gateway supports OpenAI-compatible, Anthropic Messages, and Gemini protocols and works with AI coding tools such as Claude Code, Codex, Gemini CLI, and OpenCode, usually with nothing more than a Base URL change. A model can be connected to multiple upstreams, with automatic attempts to switch when an upstream disconnects, returns an error, or times out; API keys, private keys, email addresses, phone numbers, and other sensitive values are masked by default, except in welfare groups or groups explicitly marked as recording data. Usage, cost, and latency can be checked request by request in the console, and keys, groups, quotas, and billing can be managed in one place for individual development, team collaboration, or enterprise production.
+**[OlithmRouter]({{OLITHM_LINK}})** — a unified LLM API gateway operated by OLITHM, built to give developers a clear and hassle-free way to use leading models from one account. With one account, one API key, and one gateway, you can call models such as GPT, Claude, and Gemini without registering, topping up, and maintaining a separate integration for each provider. The same gateway supports OpenAI-compatible, Anthropic Messages, and Gemini protocols and works with AI coding tools such as Claude Code, Codex, Gemini CLI, and OpenCode, usually with nothing more than a Base URL change. A model can be connected to multiple upstreams, with automatic attempts to switch when an upstream disconnects, returns an error, or times out; API keys, private keys, email addresses, phone numbers, and other sensitive values are masked by default. Usage, cost, and latency can be checked request by request in the console, and keys, groups, quotas, and billing can be managed in one place for individual development, team collaboration, or enterprise production.
 ```
 
-> 说明：固定文案只陈述 OlithmRouter 已确认的功能（三种协议、多上游故障切换、默认敏感信息脱敏、用量与费用核对等）。其中的限定语「福利或明确标注记录数据的分组除外」「通常只需修改 Base URL」必须保留，不能删减成绝对化说法；额度金额、模型数量、切换速度等未确认信息一律不写进区块。
+> 说明：固定文案只陈述 OlithmRouter 已确认的功能（三种协议、多上游故障切换、默认敏感信息脱敏、用量与费用核对等）。其中的限定语「通常只需修改 Base URL」必须保留，不能删减成绝对化说法；额度金额、模型数量、切换速度等未确认信息一律不写进区块。
 
 ## 4. 素材规范
 
@@ -195,7 +195,7 @@ Gitee 只使用纯 Markdown，不依赖 `<details>`、`<picture>`、HTML 表格�
 | --- | --- | --- |
 | 在区块里加 `<details>`、咨询行、`🎁 专属福利` 或其他赞助商表格 | 标准区块固定为三部分，额外内容会造成版式不一致 | 只保留标题、横幅、介绍段 |
 | 写「30+ 模型」「毫秒级切换」「不降智」等宣传语 | 不是 OlithmRouter 已确认的说法 | 保留固定文案，不自行添加 |
-| 删掉「福利或明确标注记录数据的分组除外」等限定语 | 把有条件的说明改成了绝对化承诺 | 固定文案按原样保留 |
+| 把「通常只需修改 Base URL」改成「只需修改 Base URL」等绝对化说法 | 把有条件的说明改成了绝对承诺 | 保留「通常」等限定语，固定文案按原样保留 |
 | 项目在 GitHub 与 Gitee 都有公开仓库，却只在其中一个平台展示 | 另一个平台的 README 没有赞助商区块 | 有公开仓库的平台都放；Gitee 用纯 Markdown 兼容版 |
 | 放在 README 最底部或单独的 `SPONSORS.md` | 首页不可见，不符合位置要求 | 放在标题/简介之后、正文第一节之前 |
 | Gitee 使用 `raw.githubusercontent.com` 图片或 HTML 标签 | 可能加载失败或被限制 | 素材提交到仓库，用相对路径 + 纯 Markdown |

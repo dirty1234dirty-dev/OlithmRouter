@@ -30,7 +30,7 @@ OlithmRouter is a unified LLM API gateway operated by OLITHM. It brings multiple
 - **Transparent usage records**: Review the model, token usage, cost, and latency of each request, with export support.
 - **Flexible groups and multipliers**: Groups provide different model coverage, pricing multipliers, and use cases for development, production, or promotional access.
 - **Team and enterprise controls**: Team keys, member quotas, budgets, ledgers, and audit logs are available. High-volume users can discuss dedicated arrangements.
-- **Sensitive-data masking by default**: Before a request is sent upstream, values such as API keys, private keys, email addresses, and phone numbers are masked by default. Welfare groups or groups explicitly marked as recording data are exceptions, so review the group description before use.
+- **Sensitive-data masking by default**: Before a request is sent upstream, values such as API keys, private keys, email addresses, and phone numbers are masked by default.
 
 | Capability | What it means |
 | --- | --- |

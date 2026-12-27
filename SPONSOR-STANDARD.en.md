@@ -55,16 +55,16 @@ Replace `{{OLITHM_LINK}}` with the assigned project-specific link (required in t
 ### 3.1 Simplified Chinese
 
 ```markdown
-**[OlithmRouter]({{OLITHM_LINK}})** —— 由 OLITHM 运营的统一 LLM API 中转网关，致力于为开发者提供统一、透明、省心的多模型接入体验。一个账号、一把 API Key、一个入口，即可调用 GPT、Claude、Gemini 等主流模型，无需为每个模型分别注册、充值或维护不同的接入方式；同一个网关支持 OpenAI 兼容、Anthropic Messages 与 Gemini 三种协议，适配 Claude Code、Codex、Gemini CLI、OpenCode 等 AI 编程工具，通常只需修改 Base URL 即可接入。同一模型可连接多个上游，在上游断线、报错或超时时自动尝试切换；请求默认对 API Key、私钥、邮箱、手机号等敏感信息脱敏（福利或明确标注记录数据的分组除外），调用用量、费用与耗时可在控制台逐条核对。无论是日常开发、团队协作还是企业生产环境，都能在一个控制台里管理 Key、分组、额度与账单。
+**[OlithmRouter]({{OLITHM_LINK}})** —— 由 OLITHM 运营的统一 LLM API 中转网关，致力于为开发者提供统一、透明、省心的多模型接入体验。一个账号、一把 API Key、一个入口，即可调用 GPT、Claude、Gemini 等主流模型，无需为每个模型分别注册、充值或维护不同的接入方式；同一个网关支持 OpenAI 兼容、Anthropic Messages 与 Gemini 三种协议，适配 Claude Code、Codex、Gemini CLI、OpenCode 等 AI 编程工具，通常只需修改 Base URL 即可接入。同一模型可连接多个上游，在上游断线、报错或超时时自动尝试切换；请求默认对 API Key、私钥、邮箱、手机号等敏感信息脱敏，调用用量、费用与耗时可在控制台逐条核对。无论是日常开发、团队协作还是企业生产环境，都能在一个控制台里管理 Key、分组、额度与账单。
 ```
 
 ### 3.2 English
 
 ```markdown
-**[OlithmRouter]({{OLITHM_LINK}})** — a unified LLM API gateway operated by OLITHM, built to give developers a clear and hassle-free way to use leading models from one account. With one account, one API key, and one gateway, you can call models such as GPT, Claude, and Gemini without registering, topping up, and maintaining a separate integration for each provider. The same gateway supports OpenAI-compatible, Anthropic Messages, and Gemini protocols and works with AI coding tools such as Claude Code, Codex, Gemini CLI, and OpenCode, usually with nothing more than a Base URL change. A model can be connected to multiple upstreams, with automatic attempts to switch when an upstream disconnects, returns an error, or times out; API keys, private keys, email addresses, phone numbers, and other sensitive values are masked by default, except in welfare groups or groups explicitly marked as recording data. Usage, cost, and latency can be checked request by request in the console, and keys, groups, quotas, and billing can be managed in one place for individual development, team collaboration, or enterprise production.
+**[OlithmRouter]({{OLITHM_LINK}})** — a unified LLM API gateway operated by OLITHM, built to give developers a clear and hassle-free way to use leading models from one account. With one account, one API key, and one gateway, you can call models such as GPT, Claude, and Gemini without registering, topping up, and maintaining a separate integration for each provider. The same gateway supports OpenAI-compatible, Anthropic Messages, and Gemini protocols and works with AI coding tools such as Claude Code, Codex, Gemini CLI, and OpenCode, usually with nothing more than a Base URL change. A model can be connected to multiple upstreams, with automatic attempts to switch when an upstream disconnects, returns an error, or times out; API keys, private keys, email addresses, phone numbers, and other sensitive values are masked by default. Usage, cost, and latency can be checked request by request in the console, and keys, groups, quotas, and billing can be managed in one place for individual development, team collaboration, or enterprise production.
 ```
 
-> The fixed copy states only confirmed OlithmRouter capabilities (three protocols, multi-upstream failover, default masking of sensitive data, per-request usage and cost in the console). Qualifiers such as "except in welfare groups or groups explicitly marked as recording data" and "usually with nothing more than a Base URL change" must be kept and must not be turned into absolute claims. Do not put credit amounts, model counts, or failover speed claims into the block.
+> The fixed copy states only confirmed OlithmRouter capabilities (three protocols, multi-upstream failover, default masking of sensitive data, per-request usage and cost in the console). The qualifier "usually with nothing more than a Base URL change" must be kept and must not be turned into an absolute claim. Do not put credit amounts, model counts, or failover speed claims into the block.
 
 ## 4. Asset rules
 
@@ -195,7 +195,7 @@ Before committing, confirm every item:
 | --- | --- | --- |
 | Adding `<details>`, an inquiry line, `🎁 Exclusive offer`, or an other-sponsors table | The standard block is exactly three parts; extras make layouts inconsistent | Keep only the heading, banner, and description paragraph |
 | Writing slogans such as "30+ models", "millisecond failover", or "no degradation" | Not confirmed OlithmRouter claims | Keep the fixed copy and add nothing |
-| Deleting qualifiers such as "except in welfare groups or groups explicitly marked as recording data" | Turns conditional statements into absolute promises | Keep the fixed copy as written |
+| Turning "usually with nothing more than a Base URL change" into an absolute claim such as "only a Base URL change is needed" | Turns a conditional statement into an absolute promise | Keep qualifiers such as "usually" and the fixed copy as written |
 | The project has public repositories on both GitHub and Gitee, but only one shows the block | The other platform's README has no sponsor block | Show it on every platform that hosts the project; use the plain-Markdown Gitee version |
 | At the bottom of the README or in a separate `SPONSORS.md` | Not visible from the repository home page | Place it after the title/intro and before the first body section |
 | `raw.githubusercontent.com` images or HTML tags on Gitee | May fail to load or be restricted | Commit assets to the repository and use relative paths with plain Markdown |
