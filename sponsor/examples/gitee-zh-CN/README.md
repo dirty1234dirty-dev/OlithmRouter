@@ -1,24 +1,16 @@
 # Creator Demo · 示例项目
 
-> **版式示例说明**：这是 OlithmRouter 创作者赞助计划的 Gitee 简体中文版完整示例，使用纯 Markdown，不依赖 `<details>`、`<picture>` 或外部图床。`Creator Demo` 与表格中的 `Example DevTools` 均为虚构，仅用于展示版式；实际使用时请替换为你自己的项目内容与真实赞助商信息。标准见 [SPONSOR-STANDARD.md](../../../SPONSOR-STANDARD.md)。
+> **版式示例说明**：这是 OlithmRouter 创作者赞助计划的 Gitee 简体中文版完整示例，使用纯 Markdown，不依赖 `<details>`、`<picture>` 或外部图床。`Creator Demo` 为虚构项目，仅用于展示「标题 + 可点击横幅 + 赞助商介绍」三部分版式；实际使用时请替换为你自己的项目内容。标准见 [SPONSOR-STANDARD.md](../../../SPONSOR-STANDARD.md)。
 
 ## ❤️ 赞助商
 
-> 想成为赞助商？请联系 [维护者邮箱](mailto:sponsor@example.com)。
+[![OlithmRouter — 统一 LLM API 中转网关](assets/sponsors/olithmrouter/banner-light.png)](https://olithm.com/?utm_source=gitee&utm_medium=sponsor&utm_campaign=creator-demo)
 
-[![OlithmRouter — 统一 LLM API 中转站](assets/sponsors/olithmrouter/banner-light.png)](https://olithm.com/?utm_source=gitee&utm_medium=sponsor&utm_campaign=creator-demo)
-
-**[OlithmRouter](https://olithm.com/?utm_source=gitee&utm_medium=sponsor&utm_campaign=creator-demo)** 是 OLITHM 运营的统一 LLM API 中转网关：一个账号、一把 API Key、一个入口，即可调用 GPT、Claude、Gemini 等主流模型。同一个网关支持 OpenAI 兼容、Anthropic Messages 与 Gemini 三种协议，可接入 Claude Code、Codex、Gemini CLI、OpenCode 等工具；同一模型可连接多个上游，在上游断线、报错或超时时自动尝试切换，调用用量、费用与耗时可在控制台逐条核对。
-
-🎁 **专属福利**：通过[本项目的专属链接](https://olithm.com/?utm_source=gitee&utm_medium=sponsor&utm_campaign=creator-demo)注册，注册或绑定指定邮箱可能获得试用额度，金额与条件以注册页实时显示为准。
-
-| 赞助商 | 介绍 |
-| --- | --- |
-| [![Example DevTools](assets/sponsors/example-devtools/logo.png)](https://example.com/example-devtools) | [Example DevTools](https://example.com/example-devtools) — 示例赞助商（虚构，仅用于演示多赞助商表格；实际使用时请替换为真实赞助商并删除本说明）。 |
+**[OlithmRouter](https://olithm.com/?utm_source=gitee&utm_medium=sponsor&utm_campaign=creator-demo)** —— 由 OLITHM 运营的统一 LLM API 中转网关，致力于为开发者提供统一、透明、省心的多模型接入体验。一个账号、一把 API Key、一个入口，即可调用 GPT、Claude、Gemini 等主流模型，无需为每个模型分别注册、充值或维护不同的接入方式；同一个网关支持 OpenAI 兼容、Anthropic Messages 与 Gemini 三种协议，适配 Claude Code、Codex、Gemini CLI、OpenCode 等 AI 编程工具，通常只需修改 Base URL 即可接入。同一模型可连接多个上游，在上游断线、报错或超时时自动尝试切换；请求默认对 API Key、私钥、邮箱、手机号等敏感信息脱敏（福利或明确标注记录数据的分组除外），调用用量、费用与耗时可在控制台逐条核对。无论是日常开发、团队协作还是企业生产环境，都能在一个控制台里管理 Key、分组、额度与账单。
 
 ## 项目简介
 
-这里开始是你的正文第一节。实际使用时，赞助商区块应位于标题、徽章、一句话简介之后，正文第一节之前，并直接显示。
+这里开始是你的正文第一节。实际使用时，赞助商区块位于标题、徽章、一句话简介之后，正文第一节之前，直接显示；区块内只有标题、可点击横幅与赞助商介绍三部分。
 
 ## 安装
 

@@ -124,10 +124,10 @@ Some image and video models are billed per request. Account balance, key quotas,
 
 ## 🤝 Creator Sponsorship Program
 
-OlithmRouter offers free model credit to creators of public projects. Apply by displaying the OlithmRouter sponsor block in your project's README on both **GitHub and Gitee**, following one standard format. The block uses the same structure as the [sub2api](https://github.com/Wei-Shaw/sub2api) README: an expanded main-sponsor banner followed by a table for additional sponsors. GitHub uses `<details open>`, `<picture>`, and an HTML table; Gitee uses a plain-Markdown compatible version.
+OlithmRouter offers free model credit to creators of public projects. Apply by displaying the OlithmRouter sponsor block in your project's README on both **GitHub and Gitee**, following one standard format. The block matches the sponsor section in the [sub2api](https://github.com/Wei-Shaw/sub2api) README and has only three parts: a `## ❤️ Sponsors` heading, a clickable banner image, and a sponsor description that opens with the brand name. GitHub uses `<picture>` to switch between light and dark banners; Gitee uses a plain-Markdown image link.
 
 - **What creators receive**: free model credit after approval and display verification. The eligible models, amount, and validity period are stated in the approval notice.
-- **What you need to do**: show OlithmRouter as the main sponsor in the README of the same project on both GitHub and Gitee, label it clearly as sponsorship, and use the project-specific link throughout.
+- **What you need to do**: show OlithmRouter under a Sponsors heading (heading + clickable banner + fixed description paragraph) in the README of the same project on both GitHub and Gitee, and use the project-specific link throughout.
 - **How to apply**: contact us through [Support](https://www.olithm.com/support) or [Telegram](https://t.me/OLITHM) with your project and both repository URLs.
 
 | Document | What it covers |

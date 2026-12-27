@@ -12,7 +12,7 @@ This document defines the program rules. For layout and copy standards, see [SPO
 | Who can apply | Creators and open-source maintainers with public projects on both GitHub and Gitee |
 | What you receive | Free model credit. Model scope, amount, and validity period are stated in the approval notice |
 | Placement | Default-branch README on both GitHub and Gitee, after the title, badges, and one-line intro, and before the first body section |
-| Format | OlithmRouter is the main sponsor, using the official banner, fixed copy, and a project-specific link |
+| Format | A `## ❤️ Sponsors` heading, a clickable official OlithmRouter banner, and the fixed sponsor description paragraph — these three parts only |
 | Minimum display period | At least 30 days from credit issuance; renewal can be requested before expiry |
 | How to apply | [Support](https://www.olithm.com/support) or [Telegram](https://t.me/OLITHM) |
 
@@ -38,11 +38,11 @@ If any item is missing, we will ask you to fix it within a deadline. If it is st
 
 1. **Both platforms**: The corresponding repositories on GitHub and Gitee must both display the block. One platform alone does not count.
 2. **Placement**: Put the sponsor block after the README title, badges, and one-line intro, and before the first body section. A reader should see it on the repository home page without scrolling to the bottom. Do not place it only in a separate `SPONSORS.md` or at the end of the README.
-3. **Language versions**: Use the Simplified Chinese template in Chinese README files and the English template in English README files. If the project has both Chinese and English READMEs, both must include the matching version.
-4. **Main sponsor**: OlithmRouter must be the main sponsor under `## ❤️ 赞助商` (Chinese) or `## ❤️ Sponsors` (English), using the official banner, fixed description, and "Exclusive offer" paragraph. Do not demote OlithmRouter to an ordinary table row or merge it into copy where the main sponsor is unclear.
-5. **Expanded by default**: The GitHub version uses `<details open>` so it is expanded by default. The Gitee version does not use folding and displays the block directly.
-6. **Fixed copy**: Do not change factual statements in the fixed copy, the banner assets, or the main sponsor position. You may decide whether to add a "Want to appear here?" contact line and whether to list additional sponsors in the table.
-7. **Project-specific link**: The banner, name link, and "Exclusive offer" link must all use the project-specific link assigned by OlithmRouter. Do not replace it with a personal link, another person's referral link, or an unrelated short link.
+3. **Language versions**: Use the Simplified Chinese version in Chinese README files and the English version in English README files. If the project has both Chinese and English READMEs, both must include the matching version.
+4. **Three-part structure**: The block is exactly three parts — the heading `## ❤️ 赞助商` / `## ❤️ Sponsors`, a clickable official OlithmRouter banner, and the fixed description paragraph that opens with the brand name. Do not add `<details>` folding, a sponsor inquiry line, a "🎁 Exclusive offer" paragraph, a divider, an other-sponsors table, or any extra text.
+5. **Shown by default**: Both GitHub and Gitee display the block directly, without a collapsible container.
+6. **Fixed copy**: Do not change factual statements in the fixed copy, its qualifiers (such as "except in welfare groups or groups explicitly marked as recording data" and "usually with nothing more than a Base URL change"), the official banner, or the block structure. Replace only the project-specific link. Do not add slogans, credit amounts, or offer promises inside the block.
+7. **Project-specific link**: Both the banner link and the name link must use the project-specific link assigned by OlithmRouter. Do not replace it with a personal link, another person's referral link, or an unrelated short link.
 8. **Retention**: Keep the block for at least 30 days from credit issuance and while the credit is valid or the program continues. Renewal can be requested before expiry.
 
 ## Project-specific link format
@@ -56,7 +56,7 @@ Gitee:  https://olithm.com/?utm_source=gitee&utm_medium=sponsor&utm_campaign=<ca
 
 - OlithmRouter assigns `<campaign>` in the approval notice. For a project named `creator-demo`, the campaign may be `creator-demo`.
 - If the approval notice provides a dedicated short link or registration link, use that link as provided and do not append UTM parameters yourself.
-- Every OlithmRouter link in the same README on the same platform must be identical.
+- Every OlithmRouter link in the same README on the same platform (the banner link and the name link, two in total) must be identical.
 - Do not hide the final destination behind short links, redirects, or intermediate pages, and do not append other referral parameters.
 
 ## Application and fulfillment
@@ -71,12 +71,12 @@ Gitee:  https://olithm.com/?utm_source=gitee&utm_medium=sponsor&utm_campaign=<ca
 ## Renewal, changes, and termination
 
 - **Renewal**: Contact support at least 3 days before the display period ends. Renewed credit and terms are stated in a new approval notice.
-- **Changes**: If the project is renamed, the repository is moved, the README is restructured, or other sponsors are added, keep the standard block valid. If that is not possible, contact support first.
+- **Changes**: If the project is renamed, the repository is moved, or the README is restructured, keep the standard block complete and valid (still only the heading, banner, and description). If that is not possible, contact support first.
 - **Voluntary exit**: Creators may ask to end the sponsorship early. How unused credit is handled is stated in the approval notice.
 - **Removal**: If the sponsorship expires without renewal, is terminated, or ends voluntarily, remove the OlithmRouter sponsor block and related assets from the README within 7 days.
 - **Violations**: We will first ask you to fix the issue within a deadline. If it is not fixed or the violation is serious, we may pause or terminate the program, revoke unused credit, and disqualify you from future applications:
   - displaying the block on only one platform, removing it early, or hiding it;
-  - changing the main sponsor position, key facts in the fixed copy, official assets, or the project-specific link;
+  - changing the block structure, key facts in the fixed copy, official assets, or the project-specific link, or adding folding, an inquiry line, an exclusive offer, an other-sponsors table, or other extras to the block;
   - forging display screenshots or repository status, or submitting false information;
   - making a repository private, archiving or deleting it, or turning it into an empty shell;
   - claiming "officially recommended", "official partner", "OlithmRouter certified", or other false endorsement, or otherwise misleading readers;
@@ -85,7 +85,7 @@ Gitee:  https://olithm.com/?utm_source=gitee&utm_medium=sponsor&utm_campaign=<ca
 ## Disclosure and honesty
 
 - Readers must be able to tell at a glance that the section is sponsored. Keep "赞助商" or "Sponsors" in the heading; do not rename it to "Friends", "Partners", "Media picks", or another vague label.
-- Do not invent OlithmRouter capabilities, prices, stability, free credit, or promotions. Any extra statement outside the fixed copy must be true, verifiable, and your own responsibility.
+- Do not invent OlithmRouter capabilities, prices, stability, free credit, or promotions. Any extra statement outside the fixed copy must be true, verifiable, and your own responsibility. Do not use unconfirmed slogans such as "30+ models", "millisecond failover", or "no degradation".
 - Sponsorship does not mean OlithmRouter endorses, reviews, or co-produces your project. Do not claim that your project is officially certified by OlithmRouter.
 - Creators are responsible for complying with advertising and sponsorship-disclosure rules in their jurisdiction and on their hosting platform.
 
@@ -101,7 +101,6 @@ OlithmRouter Creator Sponsorship Program — Application
 - README languages (Chinese / English / bilingual):
 - Audience or community details (optional):
 - OlithmRouter account email or user ID:
-- Existing sponsors (optional):
 - Planned go-live date:
 ```
 
@@ -111,11 +110,10 @@ OlithmRouter Creator Sponsorship Program — Application
 - [ ] Both platforms show the block after the title/intro and before the first body section
 - [ ] Chinese README uses the Simplified Chinese version; English README uses the English version; bilingual repositories have both
 - [ ] Heading is `## ❤️ 赞助商` or `## ❤️ Sponsors`
-- [ ] OlithmRouter is the main sponsor: official banner + fixed description + exclusive offer
-- [ ] GitHub uses `<details open>`; Gitee uses the plain-Markdown compatible version
-- [ ] Banner, name, and offer links all use the assigned project-specific link with matching UTM parameters
-- [ ] The three official assets are committed under `assets/sponsors/olithmrouter/` and load correctly
-- [ ] Any additional sponsors are clearly labeled and do not hide, replace, or blur the main sponsor
+- [ ] The block is exactly three parts — heading, clickable banner, fixed description paragraph — with no `<details>`, inquiry line, `🎁 Exclusive offer`, other-sponsors table, or divider
+- [ ] GitHub uses `<picture>` for light/dark banners; Gitee uses a plain-Markdown image link
+- [ ] Banner and name links both use the assigned project-specific link with matching UTM parameters
+- [ ] The official banner is committed under `assets/sponsors/olithmrouter/` and loads correctly (GitHub also needs `banner-dark.png`)
 - [ ] Credit amount, model scope, validity period, minimum display period, and review date are recorded
 
 ## Related files

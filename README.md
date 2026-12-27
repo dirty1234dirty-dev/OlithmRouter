@@ -124,10 +124,10 @@ OlithmRouter 主要按实际用量计费：
 
 ## 🤝 创作者赞助计划
 
-OlithmRouter 为公开项目的创作者提供免费模型额度。只要在自己项目的 **GitHub 与 Gitee 仓库 README** 中，按统一格式展示 OlithmRouter 赞助商区块，即可申请。区块采用与 [sub2api](https://github.com/Wei-Shaw/sub2api) README 相同的「默认展开的主赞助商横幅 + 其他赞助商表格」结构：GitHub 使用 `<details open>`、`<picture>` 与 HTML 表格，Gitee 使用纯 Markdown 兼容版。
+OlithmRouter 为公开项目的创作者提供免费模型额度。只要在自己项目的 **GitHub 与 Gitee 仓库 README** 中，按统一格式展示 OlithmRouter 赞助商区块，即可申请。区块与 [sub2api](https://github.com/Wei-Shaw/sub2api) README 的赞助商区写法一致，只有三部分：`## ❤️ 赞助商` 标题、可点击的横幅图，以及以品牌名开头的赞助商介绍段。GitHub 使用 `<picture>` 按深浅色切换横幅，Gitee 使用纯 Markdown 图片链接。
 
 - **创作者获得**：审核通过并完成展示核验后，发放免费模型额度；模型范围、额度、有效期以审核通知为准。
-- **需要做什么**：在 GitHub 与 Gitee 的同一项目 README 中，把 OlithmRouter 作为主赞助商展示，明确标注「赞助商」，并统一使用项目专属链接。
+- **需要做什么**：在 GitHub 与 Gitee 的同一项目 README 中，以「赞助商」区块展示 OlithmRouter（标题 + 可点击横幅 + 固定介绍段），并统一使用项目专属链接。
 - **申请方式**：通过[站内客服](https://www.olithm.com/support)或 [Telegram](https://t.me/OLITHM) 联系，说明项目与两个仓库地址。
 
 | 文档 | 内容 |
