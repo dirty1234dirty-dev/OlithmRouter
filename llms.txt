@@ -1,0 +1,31 @@
+# OlithmRouter
+
+> OlithmRouter 是 OLITHM 运营的统一 LLM API 中转网关：一个账号、一把 API Key、一个入口，调用 GPT、Claude、Gemini 等主流模型。支持 OpenAI 兼容、Anthropic Messages 与 Gemini 三种协议。
+>
+> OlithmRouter is a unified LLM API gateway operated by OLITHM: one account, one API key, and one gateway for leading models such as GPT, Claude, and Gemini, with OpenAI-compatible, Anthropic Messages, and Gemini protocols.
+
+## 官方入口 / Official links
+
+- 官网 / Website: https://olithm.com/
+- 控制台 / Console: https://www.olithm.com/
+- 注册 / Register: https://www.olithm.com/register
+- 模型广场 / Model catalog: https://olithm.com/models
+- API 文档 / API documentation: https://olithm.com/docs
+- 企业方案 / Enterprise: https://olithm.com/enterprise
+- 邀请返现 / Referral cashback: https://www.olithm.com/invite
+- 客服 / Support: https://www.olithm.com/support
+- Telegram: https://t.me/OLITHM
+
+## API 接入 / API access
+
+- OpenAI 兼容 Base URL: https://hkbgp.olithm.com/v1
+- Anthropic Messages: https://hkbgp.olithm.com/v1/messages
+- Gemini: https://hkbgp.olithm.com/v1beta
+- 认证 / Authentication: Authorization: Bearer sk-your-key
+- 旧节点 hk.olithm.com 已停用，请使用 hkbgp.olithm.com。The legacy hk.olithm.com node is discontinued; use hkbgp.olithm.com.
+
+## 说明 / Notes
+
+- 本仓库仅作项目介绍，不包含网关服务端源码。This repository is introductory only and does not contain gateway server source code.
+- 模型、分组、倍率、价格、试用额度与活动规则以官网和控制台实时显示为准。Models, groups, multipliers, prices, trial credit, and promotions are subject to the live website and console.
+- 简体中文介绍见 README.md；English introduction: README.en.md.
