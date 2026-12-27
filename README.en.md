@@ -1,14 +1,27 @@
-# OlithmRouter
+<div align="center">
 
-**One account, one API key, and one gateway for leading AI models.**
+<img src="assets/hero.svg" alt="OlithmRouter — one account, one API key, and one gateway for leading AI models" width="100%">
 
-[简体中文](README.md) · [English](README.en.md) · [Website](https://olithm.com/) · [Models](https://olithm.com/models) · [API Docs](https://olithm.com/docs) · [Console](https://www.olithm.com/)
+<br>
+
+[![Website](https://img.shields.io/badge/Website-olithm.com-0284c7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://olithm.com/)
+[![Models](https://img.shields.io/badge/Models-Catalog-6366f1?style=for-the-badge&logo=openai&logoColor=white)](https://olithm.com/models)
+[![API Docs](https://img.shields.io/badge/API_Docs-Guide-c026d3?style=for-the-badge&logo=readthedocs&logoColor=white)](https://olithm.com/docs)
+[![Console](https://img.shields.io/badge/Console-Dashboard-0f766e?style=for-the-badge&logo=keycdn&logoColor=white)](https://www.olithm.com/)
+
+[简体中文](README.md) · **English** · [Website](https://olithm.com/) · [Models](https://olithm.com/models) · [API Docs](https://olithm.com/docs) · [Enterprise](https://olithm.com/enterprise) · [Support](https://www.olithm.com/support)
+
+</div>
 
 OlithmRouter is a unified LLM API gateway operated by OLITHM. It brings multiple model providers together under one account, so developers do not need separate registrations, balances, and integrations for every model. Change the Base URL, add an OlithmRouter API key, and call leading models such as GPT, Claude, and Gemini from your existing tools and applications.
 
 > This repository is an introduction to OlithmRouter and does not contain the gateway server source code. Models, groups, multipliers, prices, and promotions may change. Always refer to the live website and console.
 
-## Why OlithmRouter
+<div align="center">
+  <img src="assets/architecture.svg" alt="OlithmRouter architecture: tools call multiple models through one gateway" width="100%">
+</div>
+
+## ✨ Why OlithmRouter
 
 - **One gateway, three protocols**: OpenAI-compatible, Anthropic Messages, and Gemini protocols are supported through one service.
 - **One key for multiple models**: Create, group, limit, and revoke API keys from a single console.
@@ -19,7 +32,16 @@ OlithmRouter is a unified LLM API gateway operated by OLITHM. It brings multiple
 - **Team and enterprise controls**: Team keys, member quotas, budgets, ledgers, and audit logs are available. High-volume users can discuss dedicated arrangements.
 - **Sensitive-data masking by default**: Before a request is sent upstream, values such as API keys, private keys, email addresses, and phone numbers are masked by default. Welfare groups or groups explicitly marked as recording data are exceptions, so review the group description before use.
 
-## Quick Start
+| Capability | What it means |
+| --- | --- |
+| 🔀 **Three protocols, one gateway** | OpenAI, Anthropic, and Gemini through one service |
+| 🔑 **One API key** | Manage models, groups, quotas, and revocation centrally |
+| 🛡️ **Sensitive-data masking** | Sensitive values are masked before requests go upstream by default |
+| ♻️ **Multi-upstream failover** | Automatically try another route after disconnects, errors, or timeouts |
+| 📊 **Transparent usage** | Review tokens, cost, latency, and errors for every request |
+| 👥 **Team governance** | Member quotas, team keys, budgets, ledgers, and audit logs |
+
+## 🚀 Quick Start
 
 ### OpenAI-compatible protocol
 
@@ -74,9 +96,15 @@ POST https://hkbgp.olithm.com/v1beta/models/{model}:generateContent
 
 Use this endpoint with Gemini CLI and the Google GenAI SDK. For streaming, add `?alt=sse` as required by the Gemini protocol.
 
+| Protocol | Endpoint | Typical clients |
+| --- | --- | --- |
+| OpenAI-compatible | `https://hkbgp.olithm.com/v1` | Codex, OpenCode, OpenAI SDK |
+| Anthropic Messages | `https://hkbgp.olithm.com/v1/messages` | Claude Code |
+| Gemini | `https://hkbgp.olithm.com/v1beta` | Gemini CLI, Google GenAI SDK |
+
 See the [model catalog](https://olithm.com/models) for current model IDs, groups, and live pricing. The legacy `hk.olithm.com` node has been discontinued; use `hkbgp.olithm.com`.
 
-## Pricing
+## 💳 Pricing
 
 OlithmRouter is primarily usage-based:
 
@@ -86,7 +114,7 @@ Cost = (input-token cost + output-token cost + cached-token cost) × group multi
 
 Some image and video models are billed per request. Account balance, key quotas, request costs, and error records are available in the console. Trial credit may be available when registering or binding an eligible email address; the amount and conditions shown on the registration page prevail.
 
-## Payments, Invoices, and Rewards
+## 🎁 Payments, Invoices, and Rewards
 
 - Available payment methods are shown on the payment page and may include Alipay, WeChat Pay, and Waffo Pancake options such as bank cards, Apple Pay, and Google Pay.
 - The official website states that top-ups are supervised by Waffo, with formal invoices issued and taxes handled according to applicable rules. Refer to the website and checkout page for details.
@@ -94,7 +122,7 @@ Some image and video models are billed per request. Account balance, key quotas,
 - **Lucky draw**: Earn one draw for every full $1 topped up. Prizes are credited directly to the account balance; see the lottery page for the current prize pool and odds.
 - **Model-degradation feedback**: If a model becomes noticeably less capable, goes off-topic, truncates or repeats output, or produces worse code, submit the group, model, time, and a description. Verified cases are handled under the platform rules, including reversal of charges for the affected period and a possible additional reward.
 
-## Who It Is For
+## 🎯 Who It Is For
 
 - Individual developers who want one gateway for multiple models
 - AI coding users of Claude Code, Codex, Gemini CLI, and OpenCode
@@ -102,7 +130,12 @@ Some image and video models are billed per request. Account balance, key quotas,
 - Enterprises that need high volume, dedicated routing, capacity planning, or technical support
 - Users who want to share an API service through referral cashback
 
-## Get Started
+## 🧭 Get Started
+
+<div align="center">
+  <img src="assets/quick-start.svg" alt="Get started with OlithmRouter in three steps" width="100%">
+</div>
+
 
 1. Create an account on the [registration page](https://www.olithm.com/register).
 2. Choose a model and group in the [model catalog](https://olithm.com/models).
@@ -110,7 +143,7 @@ Some image and video models are billed per request. Account balance, key quotas,
 4. Point your tool or SDK to `https://hkbgp.olithm.com/v1`.
 5. Make your first request and verify it in the usage log.
 
-## Links
+## 🔗 Links
 
 - Website: <https://olithm.com/>
 - Console: <https://www.olithm.com/>
@@ -125,10 +158,16 @@ Some image and video models are billed per request. Account balance, key quotas,
 - Terms of Service: <https://olithm.com/terms>
 - Privacy Policy: <https://olithm.com/privacy>
 
-## Security
+## 🔐 Security
 
 Never place an API key in frontend code, a public repository, or a chat message. Store it in an environment variable or a secrets manager. If you suspect a key has leaked, revoke it in the console immediately and create a new one.
 
 ---
 
-**OlithmRouter — One key. Multiple models. One gateway.**
+<div align="center">
+
+### OlithmRouter — One key. Multiple models. One gateway.
+
+[Get started](https://www.olithm.com/register) · [Browse models](https://olithm.com/models) · [Read the docs](https://olithm.com/docs)
+
+</div>
