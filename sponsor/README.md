@@ -60,7 +60,7 @@
 - [ ] 中文 README 用中文模板，英文 README 用英文模板；双语仓库两边齐全
 - [ ] 标题保留「赞助商 / Sponsors」
 - [ ] 区块只有三部分：标题、可点击横幅、固定介绍段；没有 `<details>`、`<summary>`、咨询行、`🎁 专属福利`、分隔线或其他赞助商表格
-- [ ] 全文搜索不到 `{{`，HTML 注释已删除
+- [ ] 全文搜索不到 `{{`
 - [ ] 官方横幅 `banner.png` 已提交到 `assets/sponsors/olithmrouter/`，两个平台都能加载
 - [ ] GitHub 使用居中 `<p align="center">` + `<img>` 图片链接；Gitee 使用纯 Markdown 图片链接，没有 HTML、`raw.githubusercontent.com`
 - [ ] 名称链接为项目专属链接；横幅链接为同一专属链接（两处一致、`utm_source` 正确）或本人站内邀请链接
