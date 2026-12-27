@@ -9,7 +9,7 @@
 [![API Docs](https://img.shields.io/badge/API_Docs-Guide-c026d3?style=for-the-badge&logo=readthedocs&logoColor=white)](https://olithm.com/docs)
 [![Console](https://img.shields.io/badge/Console-Dashboard-0f766e?style=for-the-badge&logo=keycdn&logoColor=white)](https://www.olithm.com/)
 
-[简体中文](README.md) · **English** · [Website](https://olithm.com/) · [Models](https://olithm.com/models) · [API Docs](https://olithm.com/docs) · [Enterprise](https://olithm.com/enterprise) · [Support](https://www.olithm.com/support)
+[简体中文](README.md) · **English** · [Website](https://olithm.com/) · [Models](https://olithm.com/models) · [API Docs](https://olithm.com/docs) · [Enterprise](https://olithm.com/enterprise) · [Creator Program](CREATORS.en.md) · [Support](https://www.olithm.com/support)
 
 </div>
 
@@ -121,6 +121,20 @@ Some image and video models are billed per request. Account balance, key quotas,
 - **Referral cashback**: Earn 10% cashback into a separate cashback wallet whenever an invited friend tops up. Cashback can be transferred to the account balance, and withdrawals can be requested from $50. The top five referrers by monthly cashback receive a doubled 20% rate in the following month. Cashback is reversed if the friend's top-up is refunded.
 - **Lucky draw**: Earn one draw for every full $1 topped up. Prizes are credited directly to the account balance; see the lottery page for the current prize pool and odds.
 - **Model-degradation feedback**: If a model becomes noticeably less capable, goes off-topic, truncates or repeats output, or produces worse code, submit the group, model, time, and a description. Verified cases are handled under the platform rules, including reversal of charges for the affected period and a possible additional reward.
+
+## 🤝 Creator Sponsorship Program
+
+OlithmRouter offers free model credit to creators of public projects. Apply by displaying the OlithmRouter sponsor block in your project's README on both **GitHub and Gitee**, following one standard format. The block uses the same structure as the [sub2api](https://github.com/Wei-Shaw/sub2api) README: an expanded main-sponsor banner followed by a table for additional sponsors. GitHub uses `<details open>`, `<picture>`, and an HTML table; Gitee uses a plain-Markdown compatible version.
+
+- **What creators receive**: free model credit after approval and display verification. The eligible models, amount, and validity period are stated in the approval notice.
+- **What you need to do**: show OlithmRouter as the main sponsor in the README of the same project on both GitHub and Gitee, label it clearly as sponsorship, and use the project-specific link throughout.
+- **How to apply**: contact us through [Support](https://www.olithm.com/support) or [Telegram](https://t.me/OLITHM) with your project and both repository URLs.
+
+| Document | What it covers |
+| --- | --- |
+| [Creator Sponsorship Program](CREATORS.en.md) | Eligibility, credit terms, two-platform display requirements, review, and termination |
+| [Sponsor Block Standard](SPONSOR-STANDARD.en.md) | Layout, fixed copy, assets, link rules, and common mistakes |
+| [Creator Kit](sponsor/README.md) | Copy-paste templates for GitHub and Gitee, full examples, and a self-check list |
 
 ## 🎯 Who It Is For
 

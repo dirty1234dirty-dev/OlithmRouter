@@ -24,8 +24,17 @@
 - 认证 / Authentication: Authorization: Bearer sk-your-key
 - 旧节点 hk.olithm.com 已停用，请使用 hkbgp.olithm.com。The legacy hk.olithm.com node is discontinued; use hkbgp.olithm.com.
 
+## 创作者赞助 / Creator sponsorship
+
+- 创作者赞助计划 / Creator program: https://github.com/dirty1234dirty-dev/OlithmRouter/blob/main/CREATORS.md
+- 创作者赞助计划（English）: https://github.com/dirty1234dirty-dev/OlithmRouter/blob/main/CREATORS.en.md
+- 赞助商区块标准 / Sponsor block standard: https://github.com/dirty1234dirty-dev/OlithmRouter/blob/main/SPONSOR-STANDARD.md
+- 赞助商区块标准（English）: https://github.com/dirty1234dirty-dev/OlithmRouter/blob/main/SPONSOR-STANDARD.en.md
+- 模板、素材与示例 / Templates, assets, and examples: https://github.com/dirty1234dirty-dev/OlithmRouter/tree/main/sponsor
+- 说明：创作者需在 GitHub 与 Gitee 的同一项目 README 中按标准展示 OlithmRouter 赞助商区块；具体免费模型额度、模型范围与有效期以审核通知为准。Creators must display the OlithmRouter sponsor block to the standard in the README of the same project on both GitHub and Gitee; credit amount, eligible models, and validity period are stated in the approval notice.
+
 ## 说明 / Notes
 
 - 本仓库仅作项目介绍，不包含网关服务端源码。This repository is introductory only and does not contain gateway server source code.
 - 模型、分组、倍率、价格、试用额度与活动规则以官网和控制台实时显示为准。Models, groups, multipliers, prices, trial credit, and promotions are subject to the live website and console.
-- 简体中文介绍见 README.md；English introduction: README.en.md.
+- 简体中文介绍见 README.md；English introduction: README.en.md；创作者赞助规则见 CREATORS.md / CREATORS.en.md；赞助商区块标准见 SPONSOR-STANDARD.md / SPONSOR-STANDARD.en.md。

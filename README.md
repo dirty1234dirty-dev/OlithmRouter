@@ -9,7 +9,7 @@
 [![API Docs](https://img.shields.io/badge/API_Docs-接入文档-c026d3?style=for-the-badge&logo=readthedocs&logoColor=white)](https://olithm.com/docs)
 [![Console](https://img.shields.io/badge/Console-控制台-0f766e?style=for-the-badge&logo=keycdn&logoColor=white)](https://www.olithm.com/)
 
-**简体中文** · [English](README.en.md) · [官网](https://olithm.com/) · [模型广场](https://olithm.com/models) · [API 文档](https://olithm.com/docs) · [企业方案](https://olithm.com/enterprise) · [客服](https://www.olithm.com/support)
+**简体中文** · [English](README.en.md) · [官网](https://olithm.com/) · [模型广场](https://olithm.com/models) · [API 文档](https://olithm.com/docs) · [企业方案](https://olithm.com/enterprise) · [创作者赞助](CREATORS.md) · [客服](https://www.olithm.com/support)
 
 </div>
 
@@ -121,6 +121,20 @@ OlithmRouter 主要按实际用量计费：
 - **邀请返现**：好友每次充值，邀请人可获得 10% 返现进入独立返现钱包；返现可转入账户余额，满 $50 可申请提现。每月返现排名前 5 名，次月返现比例翻倍至 20%。好友退款时，对应返现会扣回。
 - **幸运抽奖**：每累计充值满 $1 获得 1 次抽奖机会，奖金直接进入账户余额；奖池与概率以抽奖页为准。
 - **模型降智反馈**：发现模型明显变笨、答非所问、截断重复或代码质量下降，可提交分组、模型、时间和问题说明；核实属实后，平台会按规则处理该时段扣款并视情况给予奖励。
+
+## 🤝 创作者赞助计划
+
+OlithmRouter 为公开项目的创作者提供免费模型额度。只要在自己项目的 **GitHub 与 Gitee 仓库 README** 中，按统一格式展示 OlithmRouter 赞助商区块，即可申请。区块采用与 [sub2api](https://github.com/Wei-Shaw/sub2api) README 相同的「默认展开的主赞助商横幅 + 其他赞助商表格」结构：GitHub 使用 `<details open>`、`<picture>` 与 HTML 表格，Gitee 使用纯 Markdown 兼容版。
+
+- **创作者获得**：审核通过并完成展示核验后，发放免费模型额度；模型范围、额度、有效期以审核通知为准。
+- **需要做什么**：在 GitHub 与 Gitee 的同一项目 README 中，把 OlithmRouter 作为主赞助商展示，明确标注「赞助商」，并统一使用项目专属链接。
+- **申请方式**：通过[站内客服](https://www.olithm.com/support)或 [Telegram](https://t.me/OLITHM) 联系，说明项目与两个仓库地址。
+
+| 文档 | 内容 |
+| --- | --- |
+| [创作者赞助计划](CREATORS.md) | 申请条件、赞助内容、双平台展示要求、审核与终止规则 |
+| [赞助商区块标准](SPONSOR-STANDARD.md) | 版式、固定文案、素材、链接规范与常见错误 |
+| [Creator Kit](sponsor/README.md) | 可复制的 GitHub / Gitee 模板、完整示例与自检清单 |
 
 ## 🎯 适合谁
 
